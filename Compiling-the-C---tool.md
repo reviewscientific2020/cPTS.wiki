@@ -4,7 +4,7 @@ Welcome to the cPTS wiki!
 The c++ source code can be compiled using this command after installing all dependencies.
 ***
 
-`g++ -std=c++11 -o cPTS2 anyoption.cpp main.cpp -I /usr/local/include/date` 
+`g++ -std=c++11 -o cPTS2 main.cpp -I /usr/local/include/date` 
 
 ## Dependencies on MacOS
 You need to install XCode and the command line tools. Use the command:
