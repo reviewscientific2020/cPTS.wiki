@@ -8,9 +8,12 @@ Parses the raw image file for closly co-located timestamps, which are 4 in size,
 Currently it works only for raw images that are larger than 1 GiB. We will fix this issue in the future.
 
 ## Semantic parser for Ext4
-`sudo python3 ext4Parser.py cPTS.txt  Ext4NowNTFS.dd 0 4096`
+`python3 ext4Parser.py cPTS.txt  Ext4NowNTFS.dd 0 4096`
 
 The output is saved in the files ExtResult.txt and ExtResults.csv
 
+## Semantic parser for NTFS
+`python3 NTFStestFINALSIAPARSE.py cPTS.txt ntfsexfat.dd`
 
+The output is saved to the file NTFSResults.txt
 
