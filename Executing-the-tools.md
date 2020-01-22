@@ -1,0 +1,16 @@
+The image must be a raw dd image a raw disk file, or a forensic image mounted for instance using ewfmount or similar. You will need read access to the image file, and write access to the directory for output files.
+
+## cPTS
+`./cPTS Ext4NowNTFS.dd 4 12 2`
+
+Parses the raw image file for closly co-located timestamps, which are 4 in size, using a threshold of 12 bytes. You will get a hit when the tool found 2 timestamps within this threshold that are equal. The output is saved in the file cPTS.txt
+### Limitations of the cPTS
+Currently it works only for raw images that are larger than 1 GiB. We will fix this issue in the future.
+
+## Semantic parser for Ext4
+`sudo python3 ext4Parser.py cPTS.txt  Ext4NowNTFS.dd 0 4096`
+
+The output is saved in the files ExtResult.txt and ExtResults.csv
+
+
+
