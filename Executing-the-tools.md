@@ -1,12 +1,16 @@
 The image must be a raw dd image a raw disk file, or a forensic image mounted for instance using ewfmount or similar. You will need read access to the image file, and write access to the directory for output files.
 
 ## cPTS
-`./cPTS Ext4NowNTFS.dd <SizeOfTimeInBytes> <SearchThreshold> <NumberOfMatches`
+`./cPTS Ext4NowNTFS.dd <SizeOfTimeInBytes> <SearchThreshold> <NumberOfMatches> [minDate] [maxDate] [-t]`
 ***
 
 `./cPTS Ext4NowNTFS.dd 4 12 2`
 
 Parses the raw image file for closly co-located timestamps, in this case with a timestamp that is 4 bytes in size, using a threshold of 12 bytes. You will get a hit when the tool found 2 timestamps within this threshold that are equal, and the location of the timestamp is recorded. The output is saved in the file cPTS.txt
+
+`cPTS Ext4NowNTFS.dd 4 12 2 2008-01-01-12-00-00 2020-01-01-12-00-00 -t`
+Same as previous, but this time it only includes time range from the 1th of January 2008 to 1th of January 2020. This feature is important when investigating a incident, and it will even result in less false positives. 
+
 ### Limitations of the cPTS
 Currently it works only for raw images that are larger than 1 GiB. We will fix this issue in the future.
 
