@@ -1,7 +1,7 @@
 The image must be a raw dd image a raw disk file, or a forensic image mounted for instance using ewfmount or similar. You will need read access to the image file, and write access to the directory for output files.
 
 ## cPTS
-`./cPTS Ext4NowNTFS.dd <SizeOfTimeInBytes> <SearchThreshold> <NumberOfMatches> [minDate] [maxDate] [-t]`
+`./cPTS <disk image location> <timestamp size> <search threshold> <number of timestamps that should be the same> [min date] [max date] [-t]`
 ***
 
 `./cPTS Ext4NowNTFS.dd 4 12 2`
@@ -21,7 +21,7 @@ Currently it works only for raw images that are larger than 1 GiB. We will fix t
 The output is saved in the files ExtResult.txt and ExtResults.csv
 
 ## Semantic parser for NTFS
-`python3 NTFStestFINALSIAPARSE.py cPTS.txt ntfsexfat.dd`
+`python3 ntfsParser.py cPTS.txt ntfsexfat.dd`
 
 The output is saved to the file NTFSResults.txt. In a future version we will also add a csv file, as we did in the Ext4 parser.
 
