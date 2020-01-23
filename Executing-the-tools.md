@@ -23,5 +23,5 @@ The output is saved in the files ExtResult.txt and ExtResults.csv
 ## Semantic parser for NTFS
 `python3 NTFStestFINALSIAPARSE.py cPTS.txt ntfsexfat.dd`
 
-The output is saved to the file NTFSResults.txt
+The output is saved to the file NTFSResults.txt. In a future version we will also add a csv file, as we did in the Ext4 parser.
 
