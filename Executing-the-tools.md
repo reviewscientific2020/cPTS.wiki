@@ -18,12 +18,30 @@ Currently it works only for raw images that are larger than 1 GiB. We will fix t
 ## Semantic parser for Ext4
 `python3 ext4Parser.py cPTS.txt  Ext4AttrNowNTFS.dd 0 4096`
 
-The output is saved in the files ExtResult.txt and ExtResults.csv. The parameter 0 here means that the Ext4 partition starts on byte offset 0. The 4096 means that the block size is 4096 bytes.
-
+The output is saved in the files ExtResult.txt and ExtResults.csv. The parameter 0 here means that the Ext4 partition starts on byte offset 0. The 4096 means that the block size is 4096 bytes. The columns in the output files should be self explanatory.
+ 
 ## Semantic parser for Ext4, including statistics
 `python3 ext4ParserCSVDFRWSTesting.py cPTS.txt  Ext4AttrNowNTFS.dd 0 4096`
 
-The output is saved in the files ExtResult.txt and ExtResults.csv, but the latter have 3 extra columns at the end. The codings in these columns are: -1= real inode not found as extended attribute, 0 = a false positive (for example us miscalculating the estimated inode number), 1 = True positive, matching real inode
+The output is saved in the files ExtResult.txt and ExtResults.csv, but the latter have 4 extra columns at the end. 
+
+Inode Offset:  Was the found inode at on offset that was a 256 byte multiple?
+
+True matches recorded:  True inode number matches recorded inode number.
+
+True matches estimate: True inode number matches estimated inode number.
+
+True matches recorded or estimated:  True inode number matches recorded or estimated inode number.
+
+
+The values in these columns are:
+
+1:  Means there is a match (True Positive)
+
+0: Means the recorded/estimated number was wrong (either on known inodes or, unknown inodes).  If the inode had no inode attribute, it may indicate the entry may not be an inode.
+
+-1: Means the node had no inode number attribute, and the the estimated/recorded inode number was not updated.  We do not record these as true or false positives.  However, this may indicate the entry may not be an inode.
+
 ***
 This script only gives statistics if the image Ext4AttrNowNTFS or expExt4Attr.dd file is used, because they include the real inode number as an extended attribute saved within each inode record for the 25000.txt file and the 50 directories we created. The other images do not have this attribute. 
 ***
