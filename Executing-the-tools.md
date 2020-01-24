@@ -18,7 +18,7 @@ Currently it works only for raw images that are larger than 1 GiB. We will fix t
 ## Semantic parser for Ext4
 `python3 ext4Parser.py cPTS.txt  Ext4AttrNowNTFS.dd 0 4096`
 
-The output is saved in the files ExtResult.txt and ExtResults.csv
+The output is saved in the files ExtResult.txt and ExtResults.csv. The parameter 0 hear means that the Ext4 partition starts on byte offset 0. The 4096 means that the block size is 4096 bytes,
 
 ## Semantic parser for Ext4, including statistics
 `python3 ext4ParserCSVDFRWSTesting.py cPTS.txt  Ext4AttrNowNTFS.dd 0 4096`
