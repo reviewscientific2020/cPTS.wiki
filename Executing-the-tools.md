@@ -6,7 +6,7 @@ The image must be a raw dd image a raw disk file, or a forensic image mounted fo
 
 `./cPTS Ext4AttrNowNTFS.dd 4 12 2`
 
-Parses the raw image file for closly co-located timestamps, in this case with a timestamp that is 4 bytes in size, using a threshold of 12 bytes. You will get a hit when the tool found 2 timestamps within this threshold that are equal, and the location of the timestamp is recorded. The output is saved in the file cPTS.txt
+Parses the raw image file for closly co-located timestamps, in this case with a timestamp that is 4 bytes in size, using a threshold of 12 bytes. You will get a hit when the tool found 2 timestamps within this particular set of timestamps that are equal, and the location of the timestamp is recorded. The output is saved in the file cPTS.txt
 
 `cPTS Ext4AttrNowNTFS.dd 4 12 2 2008-01-01-12-00-00 2020-01-01-12-00-00 -t`
 ***
