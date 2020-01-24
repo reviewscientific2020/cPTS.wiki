@@ -1,5 +1,3 @@
-Welcome to the cPTS wiki!
-
 ## Compiling on MacOS
 The c++ source code can be compiled using this command after installing all dependencies.
 ***
