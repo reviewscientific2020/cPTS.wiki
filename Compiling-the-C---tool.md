@@ -5,9 +5,9 @@ The c++ source code can be compiled using this command after installing all depe
 ***
 
 `g++ -std=c++11 -o cPTS anyoption.cpp main.cpp -I /usr/local/include/date` 
+***
 
 You may need to include mio if it does not compile.
-***
 `g++ -std=c++11 -o cPTS anyoption.cpp main.cpp -I /usr/local/include/date -I /usr/local/include/mio`  
 
 ## Dependencies on MacOS
