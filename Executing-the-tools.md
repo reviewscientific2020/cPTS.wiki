@@ -23,7 +23,7 @@ The output is saved in the files ExtResult.txt and ExtResults.csv
 ## Semantic parser for Ext4, including statistics
 `python3 ext4ParserCSVDFRWSTesting.py cPTS.txt  Ext4AttrNowNTFS.dd 0 4096`
 
-The output is saved in the files ExtResult.txt and ExtResults.csv, but the latter have 3 extra columns at the end. The codings in these columns are: -1= real inode not found as extended attribute, 0 = not matching real inode, 1 = matching real inode
+The output is saved in the files ExtResult.txt and ExtResults.csv, but the latter have 3 extra columns at the end. The codings in these columns are: -1= real inode not found as extended attribute, 0 = a false positive (for example us miscalculating the estimated inode number), 1 = True positive, matching real inode
 ***
 This script only gives statistics if the image Ext4AttrNowNTFS or expExt4Attr.dd file is used, because they include the real inode number as an extended attribute saved within each inode record for the 25000.txt file and the 50 directories we created. The other images do not have this attribute. 
 ***
