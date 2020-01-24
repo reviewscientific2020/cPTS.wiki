@@ -1,4 +1,4 @@
-You will need to install the libraries you are missing on your system, We are including these: 
+You will need to install the libraries you are missing on your system. We are including these: 
 
 import sys
 
