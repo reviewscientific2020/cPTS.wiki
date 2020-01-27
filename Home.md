@@ -1,5 +1,5 @@
 ## Anonymous Review
-The tools found here is prepared for anonymous review. Therefore, we have removed any personal data that could identify the researchers. 
+The tools found here are prepared for anonymous review. Therefore, we have removed any personal data that could identify the researchers. 
 
 ## Data sets do not include personal data
 Data sets can be found in the release tab.
